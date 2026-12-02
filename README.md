@@ -87,25 +87,6 @@ I enjoy turning ideas into useful products—from experimenting with models to b
 
 ---
 
-## 📊 GitHub Activity Dashboard
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/8B5CF6/Varshith0105" width="100%" alt="GitHub contribution calendar for Varshith Julakanti" />
-</p>
-
-### Recent Project Activity
-
-| Repository | Latest work visible on GitHub |
-|---|---|
-| [KshetraIQ](https://github.com/Varshith0105/KshetraIQ) | [Plant vision and satellite intelligence architecture updates](https://github.com/Varshith0105/KshetraIQ/commit/28b0ec0c17277a688445d74e60b980a9aa0d36df) |
-| [MailMind-AI](https://github.com/Varshith0105/MailMind-AI) | [Live Gmail assistant documentation and UI captures](https://github.com/Varshith0105/MailMind-AI/commit/1af171b03c2dd87df5181aadc8a7dbbe8b0fa43e) |
-| [Drug Discovery AI](https://github.com/Varshith0105/Drug_Discovery_AI_CNN-Based) | [Prediction-flow reliability and UI fixes](https://github.com/Varshith0105/Drug_Discovery_AI_CNN-Based/commit/d59b441a861433347696eb1355f109120359ced7) |
-| [AI Resume Screener](https://github.com/Varshith0105/AI-RESUME-SCREENER) | [Backend health endpoint for deployment checks](https://github.com/Varshith0105/AI-RESUME-SCREENER/commit/a8fe2aa4b98473e6cbedca922265f85d0353efda) |
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Varshith0105/Varshith0105/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution activity graph" />
-</p>
-
 <table width="100%" cellspacing="0" cellpadding="8">
 <tr>
 <td width="50%" align="center" valign="top">

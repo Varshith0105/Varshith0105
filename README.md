@@ -87,6 +87,10 @@ I enjoy turning ideas into useful products—from experimenting with models to b
 
 ---
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Varshith0105/Varshith0105/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D city-style GitHub contribution activity graph" />
+</p>
+
 <table width="100%" cellspacing="0" cellpadding="8">
 <tr>
 <td width="50%" align="center" valign="top">

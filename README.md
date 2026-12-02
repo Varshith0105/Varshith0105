@@ -75,9 +75,11 @@ I enjoy turning ideas into useful products—from experimenting with models to b
 | **JARVIS / VORTEX – Personal AI Assistant** | Personal AI assistant concept exploring voice interaction, contextual memory, and task-oriented AI agents. | Voice-first interaction; memory-aware assistance; agent-based task execution | Next.js, TypeScript, AI Agents | [GitHub](https://github.com/Varshith0105/your-personal-ai-chat) |
 | **Drug Discovery AI – Drug–Target Interaction Prediction** | Deep-learning platform for predicting interactions using molecular and protein information. | Drug–target interaction prediction; deep-learning pipeline; model evaluation and prediction | Python, PyTorch, CNN, Transformers, CatBoost | [GitHub](https://github.com/Varshith0105/Drug_Discovery_AI_CNN-Based) · [Live Demo](https://drug-discovery-ai-cnn-based.vercel.app/) |
 | **AI Resume Screener** | Application for comparing resume skills and experience against job descriptions to support candidate matching. | Resume parsing and comparison; skill matching; job-description analysis | Java, Spring Boot, React, Generative AI | [GitHub](https://github.com/Varshith0105/AI-RESUME-SCREENER) · [Live Demo](https://ai-resume-screener-xog4.onrender.com/) |
-| **Stock Price Prediction** | LSTM-based time-series project that learns patterns from historical stock-price data to produce forecasts. | Historical data analysis; LSTM forecasting; actual-versus-predicted comparison | Python, LSTM, TensorFlow, Keras | [GitHub](https://github.com/Varshith0105/stock-predictor-pro) · [Live Demo](https://stockpredectionai.vercel.app/) |
+| **StockAI – Stock Price Prediction** | Market-data dashboard that uses a currently active Linear Regression model for short-term price forecasts and compares actual versus predicted prices. | Market data; historical analysis; configurable forecast windows; model comparison support | Python, Pandas, NumPy, Scikit-learn, Linear Regression | [GitHub](https://github.com/Varshith0105/stock-predictor-pro) · [Live Demo](https://stockpredectionai.vercel.app/) |
 | **EduSphere LMS** | Full-stack learning management system for courses, assessments, student progress, and instructor workflows. | Course management; assessment workflows; progress tracking | React, TypeScript, Java 21, Spring Boot, SQL | [GitHub](https://github.com/Varshith0105/EDUSPHERE-LMS) |
-| **Skin Disease Prediction – SmartSkinAI** | Deep-learning image classification project for skin-condition screening. | Image classification; model-based predictions; healthcare-oriented screening support | Python, TensorFlow, Keras, Flask, Firebase | [GitHub](https://github.com/Varshith0105/Skin-disease-Prediction) · [Live Demo](https://07saroj.github.io/SmartSkinAI/) |
+| **AI Resume Analyzer & Interview Portal** | Full-stack ATS and interview-preparation platform with candidate, recruiter, and admin workflows. | PDF parsing; ATS scoring; skill-gap analysis; Gemini interview Q&A; application tracking | Java 21, Spring Boot, React 19, MySQL, Gemini AI | [GitHub](https://github.com/Varshith0105/AI-RESUME-ANALYSER) |
+| **Semantic Search System** | Meaning-based document retrieval combining embeddings, FAISS, fuzzy clustering, and semantic query caching. | Sentence Transformers; vector similarity search; Fuzzy C-Means; semantic cache | Python, FastAPI, Sentence Transformers, FAISS | [GitHub](https://github.com/Varshith0105/semantic-search-system) |
+| **SmartSkinAI – Skin Disease Detection** | Team-built healthcare web app using a ResNet-based CNN to classify 10 skin-condition categories, with report generation and doctor discovery features. | Image classification; PDF reports; WhatsApp report delivery; nearby doctor finder | Python, TensorFlow, Flask, Firebase, Twilio | [GitHub](https://github.com/Varshith0105/SmartSkinAI) · [Live Demo](https://07saroj.github.io/SmartSkinAI/) |
 
 <p align="center">
 <a href="https://github.com/Varshith0105?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/></a>
@@ -88,7 +90,20 @@ I enjoy turning ideas into useful products—from experimenting with models to b
 ## 📊 GitHub Activity Dashboard
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Varshith0105/Varshith0105/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D city-style GitHub contribution activity graph"/>
+  <img src="https://ghchart.rshah.org/8B5CF6/Varshith0105" width="100%" alt="GitHub contribution calendar for Varshith Julakanti" />
+</p>
+
+### Recent Project Activity
+
+| Repository | Latest work visible on GitHub |
+|---|---|
+| [KshetraIQ](https://github.com/Varshith0105/KshetraIQ) | [Plant vision and satellite intelligence architecture updates](https://github.com/Varshith0105/KshetraIQ/commit/28b0ec0c17277a688445d74e60b980a9aa0d36df) |
+| [MailMind-AI](https://github.com/Varshith0105/MailMind-AI) | [Live Gmail assistant documentation and UI captures](https://github.com/Varshith0105/MailMind-AI/commit/1af171b03c2dd87df5181aadc8a7dbbe8b0fa43e) |
+| [Drug Discovery AI](https://github.com/Varshith0105/Drug_Discovery_AI_CNN-Based) | [Prediction-flow reliability and UI fixes](https://github.com/Varshith0105/Drug_Discovery_AI_CNN-Based/commit/d59b441a861433347696eb1355f109120359ced7) |
+| [AI Resume Screener](https://github.com/Varshith0105/AI-RESUME-SCREENER) | [Backend health endpoint for deployment checks](https://github.com/Varshith0105/AI-RESUME-SCREENER/commit/a8fe2aa4b98473e6cbedca922265f85d0353efda) |
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Varshith0105/Varshith0105/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution activity graph" />
 </p>
 
 <table width="100%" cellspacing="0" cellpadding="8">

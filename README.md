@@ -81,11 +81,12 @@ I enjoy turning ideas into useful products—from experimenting with models to b
 | **Semantic Search System** | Meaning-based document retrieval combining embeddings, FAISS, fuzzy clustering, and semantic query caching. | Sentence Transformers; vector similarity search; Fuzzy C-Means; semantic cache | Python, FastAPI, Sentence Transformers, FAISS | [GitHub](https://github.com/Varshith0105/semantic-search-system) |
 | **SmartSkinAI – Skin Disease Detection** | Team-built healthcare web app using a ResNet-based CNN to classify 10 skin-condition categories, with report generation and doctor discovery features. | Image classification; PDF reports; WhatsApp report delivery; nearby doctor finder | Python, TensorFlow, Flask, Firebase, Twilio | [GitHub](https://github.com/Varshith0105/SmartSkinAI) · [Live Demo](https://07saroj.github.io/SmartSkinAI/) |
 
+
 <p align="center">
 <a href="https://github.com/Varshith0105?tab=repositories"><img src="https://img.shields.io/badge/Explore_All_Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/></a>
 </p>
 
----
+##  Github Activity
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Varshith0105/Varshith0105/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D city-style GitHub contribution activity graph" />

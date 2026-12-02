@@ -162,12 +162,12 @@ I enjoy turning ideas into useful products—from experimenting with models to b
 
 <div align="center">
 
-<a href="https://varshith0105.github.io/Varshith0105/contact/">
+<a href="mailto:varshithjulakanti@gmail.com?subject=GitHub%20Profile%20Contact">
   <img src="https://raw.githubusercontent.com/Varshith0105/Varshith0105/main/assets/connect-with-me-terminal.svg" width="100%" alt="Dark green hacker-style message form with name, optional email, message box and Send Message button. Click to open the interactive form."/>
 </a>
 
 **Want to collaborate, discuss an AI/ML idea, or just say hello?**  
-Click the terminal preview above to open the interactive contact form, then enter your name, optional email, and message.
+Click the terminal preview above to email me directly. You can also connect through LinkedIn using the link at the top of this profile.
 
 <sub><code>STATUS: CONTACT CHANNEL READY</code> · AI/ML · Generative AI · Full-Stack · Open Source</sub>
 

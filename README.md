@@ -4,7 +4,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10051d,45:3b0764,100:9333ea&height=155&section=header&text=Varshith%20Julakanti&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20%E2%80%A2%20GENERATIVE%20AI%20%E2%80%A2%20FULL-STACK%20DEVELOPER&descAlignY=63&descSize=13" alt="Varshith Julakanti profile banner"/>
 
-<a href="https://varshith-portfolio-omega.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://varshith-julakanti.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/varshith-j/"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:varshithjulakanti@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/Varshith0105?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
@@ -31,7 +31,7 @@ I'm **Varshith Julakanti**, a CSE student specializing in **AI & Machine Learnin
 - 🧠 AI projects in agriculture, drug discovery, and productivity.
 - 🛠️ **Tech:** Python, Java, React, Next.js, FastAPI, Spring Boot.
 - 💜 Open to AI/ML, GenAI, and open-source collaboration.
-- 💻 [Portfolio](https://varshith-portfolio-omega.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/varshith-j/) · [Email](mailto:varshithjulakanti@gmail.com)
+- 💻 [Portfolio](https://varshith-julakanti.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/varshith-j/) · [Email](mailto:varshithjulakanti@gmail.com)
 
 I enjoy turning ideas into useful products—from experimenting with models to building the APIs and interfaces that make them practical. I value **curiosity, clean engineering, and learning by shipping**.
 
